@@ -29,8 +29,9 @@ FloleVac
 Gimp
 1. Open the screenshot of a map taken at point 4 in an image editor (e.g. GIMP or Paint)
 1. Crop it according to your requirements
+   ![flole_6](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/images/flole_6.jpg)
 1. Check coordinates of corners chosen in step 7 of FloleVac section
-   ![flole_6](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/images/flole_6.png)
+   ![flole_7](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/images/flole_7.png)
 1. Use retrieved pairs of coordinates to calibrate the map
 
 Final card calibration:

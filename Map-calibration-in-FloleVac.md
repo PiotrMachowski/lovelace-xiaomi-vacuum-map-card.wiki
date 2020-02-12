@@ -1,4 +1,12 @@
+Preparation
+
+1. Install and configure [FloleVac](https://play.google.com/store/apps/details?id=de.flole.xiaomi) application on your Android device
+2. Make sure you have an image editor installed on your PC
+3. Download and open [this](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/files/flole.xlsx) calibration spreadsheet (it is also compatible with Google Docs)
+   ![flole_0](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/images/flole_0.jpg)
+
 FloleVac
+
 1. Open a map view
 1. Select a "Zoned cleanup" mode
 1. Draw a zone covering whole map
@@ -6,7 +14,7 @@ FloleVac
 1. Take a screenshot of a whole map
 1. Hold a "Cleanup" button to copy zones coordinates to a clipboard.
    Example result: `[[21628,25321,36028,31971,1]]`
-1. Save copied coordinates (e.g. in a notes app)
+1. Paste copied coordinates in "Zone - FloleVac" row of the calibration spreadsheet
 1. Check approximated coordinates of three corners of the zone drawn in previous step:
    1. Select a "Go" mode
    1. Mark a point near the chosen corner
@@ -17,14 +25,7 @@ FloleVac
       1. Example result a: `[21800,31800]`
       1. Example result b: `[21800,25250]`
       1. Example result c: `[35800,25450]`
-   1. Save copied coordinates
-1. Using coordinates of the zone retrieved in step 5 and three points from step 7 you can calculate exact coordinates of three corners of a zone:
-   ![flole_5](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/images/flole_5.jpg)
-   1. Coordinates of a zone consist of 5 numbers: `[[x_1, y_1, x_2, y_2, repeats]]`. Number of repeats will not be used not used for calibration.
-   1. Coordinates of each point consist of 2 numbers: `[x, y]`
-   1. Coordinates of a corner near the point "a" (`[21800,31800]`) will be the closest values for corresponding axis from zones coordinates: `[21628, 31971]`
-   1. Coordinates of a corner near the point "b" (`[21800,25250]`) will be the closest values for corresponding axis from zones coordinates: `[21628, 25321]`
-   1. Coordinates of a corner near the point "c" (`[35800,25450]`) will be the closest values for corresponding axis from zones coordinates: `[36028, 25321]`
+   1. Paste copied coordinates in corresponding rows of the calibration spreadsheet ("Point a - FloleVac", etc.)
 
 Gimp
 1. Open the screenshot of a map taken at point 4 in an image editor (e.g. GIMP or Paint)
@@ -32,9 +33,11 @@ Gimp
    ![flole_6](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/images/flole_6.jpg)
 1. Check coordinates of corners chosen in step 7 of FloleVac section
    ![flole_7](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/images/flole_7.png)
-1. Use retrieved pairs of coordinates to calibrate the map
+1. Write pairs of coordinates in correct format (`[x,y]`) to corresponding rows of the calibration spreadsheet ("Corner a - GIMP", etc.). 
 
-Final card calibration:
+
+Once all 7 rows of calibration spreadsheet are filled with correct values you can copy cards calibration to Home Assistant.
+
 ```yaml
 calibration_points:
   - vacuum:

@@ -21,7 +21,7 @@ FloleVac
       1. ![flole_2](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/images/flole_2.jpg)
       1. ![flole_3](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/images/flole_3.jpg)
       1. ![flole_4](https://raw.githubusercontent.com/wiki/PiotrMachowski/lovelace-xiaomi-vacuum-map-card/images/flole_4.jpg)
-   1. Hold a "Start" button to copy points coordinates to a clipboard
+   1. Hold a "Go there" button to copy points coordinates to a clipboard
       1. Example result a: `[21800,31800]`
       1. Example result b: `[21800,25250]`
       1. Example result c: `[35800,25450]`

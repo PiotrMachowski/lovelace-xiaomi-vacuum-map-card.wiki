@@ -5,3 +5,11 @@ You just have to add:
  * `camera_calibration: true` in [card's configuration](https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card#configuration-options)
 
 and your card will be calibrated automatically.
+
+Example configuration:
+```
+type: custom:xiaomi-vacuum-map-card
+entity: vacuum.xiaomi_vacuum
+map_camera: camera.xiaomi_cloud_map_extractor
+camera_calibration: true
+```

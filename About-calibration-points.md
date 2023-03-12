@@ -46,3 +46,8 @@ Calibration points are read from the integration if they are formatted in the fo
 ```
 - `vacuum` - represents a point in vacuum coordinates
 - `map` - represents a point on the map image (in pixels)
+
+Requirements:
+ - points have to be non-linear
+ - for the best results 3 (4 if needed) corners of a rectangle should be used
+ - points doesn't have to be within the map boundaries
